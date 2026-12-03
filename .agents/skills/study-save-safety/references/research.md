@@ -7,9 +7,9 @@ The [mirrored account feed](https://twiscan.com/en/x/poteto) contains the formal
 [Official TLC documentation](https://docs.tlapl.us/using:tlc:start) describes an explicit-state checker for finite TLA+ systems, its Java requirement, command-line configuration, and JSON counterexample export. A finite queue model can enumerate response ordering, failure, retry, and another writer without sampling. Separating account reads keeps the checked graphs small. That is why TLC fits this question. It does not verify TypeScript execution directly.
 
 The toolchain pins the [official TLA+ v1.8.0 release](https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0).
-GitHub replaced the named release asset on 1 December 2026. The downloaded bytes match the SHA-256 in the
-[official asset metadata](https://api.github.com/repos/tlaplus/tlaplus/releases/assets/819078360) and the
-digest in `scripts/toolchain.json`. A mismatch stops execution before any model runs.
+GitHub replaced the named release asset again on 3 December 2026. The verified bytes match the SHA-256 in the
+[official asset metadata](https://api.github.com/repos/tlaplus/tlaplus/releases/assets/827905782), the release-page SHA-1, and
+the digest in `scripts/toolchain.json`. A mismatch stops execution before any model runs.
 
 [Adoptium archive instructions](https://adoptium.net/installation/archives/) document local extraction and checksum verification. The harness pins Eclipse Temurin JRE 21.0.9+10 and four platform archives from the [official release](https://github.com/adoptium/temurin21-binaries/releases/tag/jdk-21.0.9%2B10). Bootstrap checks the archive digest before extraction and checks Java's reported version. It does not change the machine's Java configuration.
 
