@@ -1,0 +1,90 @@
+{
+  "reviewed_at": "2026-12-04",
+  "method": "Verified all four local annotated PDFs against current Drive SHA-256 values and checked their parent PDFs against the canonical ledger. Compared 157 annotated pages with their parent slides and mapped the additions to existing learning outcomes.",
+  "scope": "MH2100 Lectures 02, 10, 11 and the final exam review. The existing canonical PDFs and course outcomes retain their own provenance.",
+  "files": [
+    {
+      "source_id": "MH2100_Lecture_02_Annotated_PDF",
+      "compared_with": "MH2100_Lecture_02",
+      "drive_file_id": "1RsFB5jv-t4Z0Ja7m895oIArz3zxK_asa",
+      "modified_at": "2026-12-01T22:30:36.631Z",
+      "sha256": "c765cadf53da24cb62045b98dc586fe63515a0a1c5b6458ece3b9118845699b5",
+      "reviewed_for_atomic_outcomes": true,
+      "classification": "already_covered",
+      "confidence": "high",
+      "reviewed_pages": "1-49",
+      "affected_concepts": [
+        "distance-and-neighborhoods",
+        "epsilon-delta-limits",
+        "different-paths-different-limits",
+        "curved-paths-hide-obstructions",
+        "squeeze-and-continuity",
+        "limits-at-infinity",
+        "partial-derivatives-as-slices"
+      ],
+      "evidence": "Compared all 49 annotated pages with the lecture. Pages 3, 10–15, 21 and 45–49 clarify limit points, path tests, squeezing and partial derivatives already taught. The canonical source and its linked outcomes remain applicable. See docs/audits/annotation-archive-review-2026-09-24.md for the earlier comparison."
+    },
+    {
+      "source_id": "MH2100_Lecture_10_Annotated_PDF",
+      "compared_with": "MH2100_Lecture_10",
+      "drive_file_id": "16GyGeIArfEkKGhMjk2zHk3r-idp_s9Dr",
+      "modified_at": "2026-11-13T02:21:39.706Z",
+      "sha256": "79924603f3173c996bb0288202bf8b4986b3010134413b5400460d9e4885a0b6",
+      "reviewed_for_atomic_outcomes": true,
+      "classification": "already_covered",
+      "confidence": "high",
+      "reviewed_pages": "1-40",
+      "affected_concepts": [
+        "surface-charts",
+        "surface-tangent-vectors",
+        "surface-area-element",
+        "scalar-surface-integrals",
+        "surface-orientation",
+        "flux-through-surfaces"
+      ],
+      "evidence": "Compared all 40 annotated pages with the lecture. Pages 13–20 work scalar surface integrals and area, and pages 27–40 work normals, orientation and flux using the existing surface methods."
+    },
+    {
+      "source_id": "MH2100_Lecture_11_Annotated_PDF",
+      "compared_with": "MH2100_Lecture_11",
+      "drive_file_id": "1-1TbwO7OIwQ1Qt3GUIHWqoaDhLnXzoy9",
+      "modified_at": "2026-11-13T02:22:04.596Z",
+      "sha256": "e66e35de761ea12b1201e42ae11fb499dfec46aba9000b260e06787691a6e666",
+      "reviewed_for_atomic_outcomes": true,
+      "classification": "already_covered",
+      "confidence": "high",
+      "reviewed_pages": "1-36",
+      "affected_concepts": [
+        "flux-through-surfaces",
+        "curl-and-local-rotation",
+        "divergence-and-local-flow",
+        "gradient-curl-divergence",
+        "stokes-theorem",
+        "divergence-theorem"
+      ],
+      "evidence": "Compared all 36 annotated pages with the 33-page lecture. The insert on page 22 illustrates div(curl F) = 0. Pages 35–36 apply the existing Stokes boundary and orientation method to a tutorial exercise. The remaining pages add worked steps to lecture examples."
+    },
+    {
+      "source_id": "MH2100_Lecture_12_Final_Exam_Review_Annotated_PDF",
+      "compared_with": "MH2100_Lecture_12_Final_Exam_Review",
+      "drive_file_id": "1-KzgLdEnGmj4b9xIwBlf7zdadtOHaY_v",
+      "modified_at": "2026-11-16T23:07:47.371Z",
+      "sha256": "7f75104a6f351d38435bded5dc7b40f2a61ce8e64459adb63d047124e32186fb",
+      "reviewed_for_atomic_outcomes": true,
+      "classification": "already_covered",
+      "confidence": "high",
+      "reviewed_pages": "1-32",
+      "affected_concepts": [
+        "review-integral-methods",
+        "review-change-of-variables",
+        "review-lagrange-box",
+        "review-critical-points",
+        "review-total-differentiability",
+        "lagrange-two-constraints",
+        "divergence-theorem",
+        "spherical-integration"
+      ],
+      "evidence": "Compared all 32 annotated pages with the 27-page lecture. Page 16 marks a change to the example presented in this review session. Pages 28–31 work a different example using existing two-constraint Lagrange, compactness and rank checks. Page 32 applies the divergence theorem and spherical integration to a shell. The annotated examples supplement the separately identified canonical review."
+    }
+  ]
+}
