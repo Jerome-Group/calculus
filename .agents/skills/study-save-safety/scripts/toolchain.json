@@ -2,7 +2,7 @@
   "tlc": {
     "version": "1.8.0",
     "url": "https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar",
-    "sha256": "d4a12081bb7acd49d6d6158e818d8d69f8eb3f9a1f140cb39d20d50c4ce77f44"
+    "sha256": "71c10e61d3ffe3b55549a9915142f5e2da106449d83119ee5418524ac719aae7"
   },
   "java": {
     "version": "21.0.9+10",

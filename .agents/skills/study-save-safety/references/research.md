@@ -6,7 +6,10 @@ The [mirrored account feed](https://twiscan.com/en/x/poteto) contains the formal
 
 [Official TLC documentation](https://docs.tlapl.us/using:tlc:start) describes an explicit-state checker for finite TLA+ systems, its Java requirement, command-line configuration, and JSON counterexample export. A finite queue model can enumerate response ordering, failure, retry, and another writer without sampling. Separating account reads keeps the checked graphs small. That is why TLC fits this question. It does not verify TypeScript execution directly.
 
-The binary comes from the [official TLA+ v1.8.0 release](https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0), pinned by SHA-256 in `scripts/toolchain.json`. The current jar manifest identifies revision `2ef2af8c767b76e5db5cba2878f027ac07aad36c`, built at `2026-10-23T13:54:53.131Z`. GitHub replaced the named v1.8.0 asset at `2026-10-23T13:59:07Z`. Its [official asset metadata](https://api.github.com/repos/tlaplus/tlaplus/releases/assets/669295132) advertises SHA-256 `d4a12081bb7acd49d6d6158e818d8d69f8eb3f9a1f140cb39d20d50c4ce77f44`, which matches the downloaded bytes. The previous pin failed closed before any model ran. The pin identifies the bytes, including if an upstream release asset changes later. This note makes no latest-stable claim.
+The toolchain pins the [official TLA+ v1.8.0 release](https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0).
+GitHub replaced the named release asset on 1 December 2026. The downloaded bytes match the SHA-256 in the
+[official asset metadata](https://api.github.com/repos/tlaplus/tlaplus/releases/assets/819078360) and the
+digest in `scripts/toolchain.json`. A mismatch stops execution before any model runs.
 
 [Adoptium archive instructions](https://adoptium.net/installation/archives/) document local extraction and checksum verification. The harness pins Eclipse Temurin JRE 21.0.9+10 and four platform archives from the [official release](https://github.com/adoptium/temurin21-binaries/releases/tag/jdk-21.0.9%2B10). Bootstrap checks the archive digest before extraction and checks Java's reported version. It does not change the machine's Java configuration.
 
