@@ -4,9 +4,9 @@ The original Site is `appgprj_6a9f4c7cb79c8191b6f1575d9ac01778`; access is publi
 its domain is `calculus.jeromegroup.org`. No database or learner account migration is needed.
 Preserve `.openai/hosting.json`, notices, asset identity and access-controlled source links.
 
-1. Open a reviewed PR linked to its issue. Require `checks` and `conformance / check` on
-   the exact head, resolve material independent-review concerns, then squash merge through
-   GitHub protections. Never push directly to GitHub main or bypass required checks.
+1. Open a PR and verify `application`, `study_safety` and `checks` on its exact head
+   and current base. Queue the verified PR for automatic squash through protected
+   main and read back the merged tree.
 2. Use an isolated checkout of the original Site source repository. Fetch reviewed GitHub
    main and reconcile by a normal merge. Resolve conflicts to the reviewed tree; assert
    `git diff <reviewed-sha> HEAD --exit-code` for the entire tracked application tree.
