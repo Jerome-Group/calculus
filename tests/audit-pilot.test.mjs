@@ -24,7 +24,7 @@ const vite = await createSsrServer(
 );
 
 test("classified sources match the canonical ledger and observed Drive files", () => {
-  assert.equal(manifest.length, 100);
+  assert.equal(manifest.length, observed.files.length);
   assert.deepEqual(
     validateSourceManifest(manifest, sources, observed, baseline),
     [],

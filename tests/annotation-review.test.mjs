@@ -1,21 +1,24 @@
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import test from "node:test";
 
 const read = (path) =>
   JSON.parse(readFileSync(new URL(path, import.meta.url), "utf8"));
 const manifest = read("../lib/curriculum/source-manifest.json");
 const review = read("../docs/audits/annotation-review-2026-09-23.json");
-const currentReview = read("../docs/audits/annotation-review-2026-10-22.json");
+const audits = new URL("../docs/audits/", import.meta.url);
+const reviews = readdirSync(audits)
+  .filter((name) => /^annotation-review-\d{4}-\d{2}-\d{2}\.json$/.test(name))
+  .sort()
+  .map((name) => read(new URL(name, audits)));
+const reviewedFiles = reviews.flatMap((entry) => entry.files);
 
 test("dated annotation reviews account for each linked slide and annotated lecture", () => {
   const expected = manifest.filter((file) =>
     ["slide", "annotated_slide", "annotated_lecture"].includes(file.kind),
   );
   assert.deepEqual(
-    new Set(
-      [...review.files, ...currentReview.files].map((file) => file.source_id),
-    ),
+    new Set(reviewedFiles.map((file) => file.source_id)),
     new Set(expected.map((file) => file.sourceId)),
   );
   for (const file of review.files) {
@@ -28,8 +31,13 @@ test("dated annotation reviews account for each linked slide and annotated lectu
 });
 
 test("current annotation review identifies the reviewed source revisions", () => {
-  assert.equal(currentReview.files.length, 4);
-  for (const file of currentReview.files) {
+  const latestBySource = new Map();
+  for (const file of reviewedFiles) {
+    if (file.reviewed_for_atomic_outcomes)
+      latestBySource.set(file.source_id, file);
+  }
+  assert.ok(latestBySource.size > 0);
+  for (const file of latestBySource.values()) {
     const entry = manifest.find((source) => source.sourceId === file.source_id);
     assert.equal(file.drive_file_id, entry.driveFileId);
     assert.equal(file.modified_at, entry.modifiedAt);

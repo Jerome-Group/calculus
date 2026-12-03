@@ -48,7 +48,7 @@ save to the signed-in ChatGPT account through Sites D1. Public teaching remains 
 Guest work and failed account writes stay in the current tab and can be lost on reload.
 Only an account acknowledgement produces a saved state. Neither saved work nor choice
 correctness establishes mastery. Old browser records require explicit preview and import;
-their source keys remain untouched. See [the ownership decision](docs/adr/0008-account-owned-study-records.md).
+their source keys remain untouched. See [learning and study behavior](docs/learning-and-study-behavior.md).
 
 The declared D1 binding is `DB`. Generate schema migrations with `npx drizzle-kit generate`.
 After a build, apply each pending migration once to the local preview database:

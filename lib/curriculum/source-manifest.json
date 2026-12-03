@@ -441,7 +441,7 @@
     "title": "MH1100 Stewart Chapter 01 Functions And Limits",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T06:23:37.749Z",
+    "modifiedAt": "2026-11-30T14:14:13.397Z",
     "sha256": "ba7522ef58fd38d96f1c30897cbf5beb718aeeaebf6f184219e551f376f4d38e",
     "affectedConcepts": [
       "sets-functions-domains",
@@ -452,7 +452,11 @@
       "limit-laws-squeeze",
       "epsilon-delta-one-variable",
       "continuity-ivt"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1100_Stewart_Chapter_02_Derivatives",
@@ -461,7 +465,7 @@
     "title": "MH1100 Stewart Chapter 02 Derivatives",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T06:23:40.111Z",
+    "modifiedAt": "2026-11-30T14:13:52.537Z",
     "sha256": "b24d0733755ce190b16cad5b5f9c734ae8d3373481d9258ec0063176547bf512",
     "affectedConcepts": [
       "derivative-definition",
@@ -470,7 +474,11 @@
       "chain-rule-single",
       "implicit-related-rates",
       "linearization-differentials"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1100_Stewart_Chapter_03_Applications_Of_Differentiation",
@@ -479,7 +487,7 @@
     "title": "MH1100 Stewart Chapter 03 Applications Of Differentiation",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T06:23:41.860Z",
+    "modifiedAt": "2026-11-30T14:13:31.391Z",
     "sha256": "dfa5564f3edbdcff8b68c51c8e12decb161044d34d38630d20bb316c8c959581",
     "affectedConcepts": [
       "extrema-fermat",
@@ -489,7 +497,11 @@
       "optimization-single",
       "newton-method",
       "antiderivatives-single"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1100_Stewart_Chapter_06_Inverse_Functions",
@@ -498,13 +510,17 @@
     "title": "MH1100 Stewart Chapter 06 Inverse Functions",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T06:23:44.108Z",
+    "modifiedAt": "2026-11-30T14:12:51.327Z",
     "sha256": "c354b5575c610d30d5f7392dc0cb9152185b1ef5be0188d17e9ea9f669186139",
     "affectedConcepts": [
       "inverse-functions",
       "exponential-logarithmic",
       "lhopital"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1101_Chapter_01_Notes",
@@ -781,9 +797,13 @@
     "title": "MH1101 Stewart Chapter 03 Differentiation Applications",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T17:10:31.194Z",
+    "modifiedAt": "2026-11-30T14:19:56.868Z",
     "sha256": "dfa5564f3edbdcff8b68c51c8e12decb161044d34d38630d20bb316c8c959581",
-    "affectedConcepts": ["integral-antiderivatives"]
+    "affectedConcepts": ["integral-antiderivatives"],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1101_Stewart_Chapter_04_Integrals",
@@ -792,13 +812,17 @@
     "title": "MH1101 Stewart Chapter 04 Integrals",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T16:53:13.950Z",
+    "modifiedAt": "2026-11-30T14:20:17.696Z",
     "sha256": "a3a70b46953ea6caad96bbdef92981c189795e027fa78a3b3080053110d326ad",
     "affectedConcepts": [
       "riemann-integral",
       "fundamental-theorem",
       "substitution-integral"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1101_Stewart_Chapter_05_Integration_Applications",
@@ -807,14 +831,18 @@
     "title": "MH1101 Stewart Chapter 05 Integration Applications",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T17:10:32.955Z",
+    "modifiedAt": "2026-11-30T14:19:35.628Z",
     "sha256": "ad36ca9437f32e6325d3a08e81be506beae390a685054d2009ae1f4a87312e34",
     "affectedConcepts": [
       "integral-average",
       "area-between-curves",
       "disk-washer-volumes",
       "cylindrical-shells"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1101_Stewart_Chapter_07_Integration_Techniques",
@@ -823,7 +851,7 @@
     "title": "MH1101 Stewart Chapter 07 Integration Techniques",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T17:10:34.530Z",
+    "modifiedAt": "2026-11-30T14:19:14.833Z",
     "sha256": "b1ad3c1a150af5d95b7d2c1ad1452c534950bd44e2de384f1ab585cd9d8aacf0",
     "affectedConcepts": [
       "improper-integrals",
@@ -833,7 +861,11 @@
       "partial-fractions",
       "quadrature-midpoint-trapezoid",
       "simpson-rule"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH1101_Stewart_Chapter_11_Sequence_Series_Power",
@@ -842,7 +874,7 @@
     "title": "MH1101 Stewart Chapter 11 Sequence Series Power",
     "kind": "textbook",
     "status": "canonical",
-    "modifiedAt": "2026-08-12T17:10:36.319Z",
+    "modifiedAt": "2026-11-30T14:18:56.070Z",
     "sha256": "0499c986179b3dd58f6e59a67bdea8576b4dfc66ceeab87d4b036f2cb40712a1",
     "affectedConcepts": [
       "sequence-limits",
@@ -860,7 +892,11 @@
       "taylor-series",
       "binomial-series",
       "limits-with-series"
-    ]
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Drive changed the metadata timestamp. The provider SHA-256 matches the canonical ledger, so the existing coverage still applies."
   },
   {
     "sourceId": "MH2100_Lecture_01",
@@ -926,9 +962,9 @@
     "title": "MH2100_Lecture_02_Annotated",
     "kind": "annotated_lecture",
     "status": "annotated_variant",
-    "modifiedAt": "2026-09-08T22:07:14.926Z",
+    "modifiedAt": "2026-12-01T22:30:36.631Z",
     "canonicalParent": "MH2100_Lecture_02",
-    "reviewedAt": "2026-09-24",
+    "reviewedAt": "2026-12-03T17:45:32Z",
     "reviewer": "Codex",
     "coverageDiff": "already_covered",
     "affectedConcepts": [
@@ -940,7 +976,8 @@
       "limits-at-infinity",
       "partial-derivatives-as-slices"
     ],
-    "note": "Page review found explanatory annotations only; no erratum or new outcome. See docs/audits/annotation-archive-review-2026-09-24.md."
+    "note": "Compared all 49 annotated pages with the lecture. Pages 3, 10–15, 21 and 45–49 clarify limit points, path tests, squeezing and partial derivatives already taught. The canonical source and its linked outcomes remain applicable. See docs/audits/annotation-archive-review-2026-09-24.md for the earlier comparison.",
+    "sha256": "c765cadf53da24cb62045b98dc586fe63515a0a1c5b6458ece3b9118845699b5"
   },
   {
     "sourceId": "MH2100_Lecture_03",
@@ -1175,6 +1212,29 @@
     ]
   },
   {
+    "sourceId": "MH2100_Lecture_10_Annotated_PDF",
+    "course": "MH2100",
+    "driveFileId": "16GyGeIArfEkKGhMjk2zHk3r-idp_s9Dr",
+    "title": "MH2100_Lecture_10_Annotated",
+    "kind": "annotated_lecture",
+    "status": "annotated_variant",
+    "canonicalParent": "MH2100_Lecture_10",
+    "modifiedAt": "2026-11-13T02:21:39.706Z",
+    "sha256": "79924603f3173c996bb0288202bf8b4986b3010134413b5400460d9e4885a0b6",
+    "affectedConcepts": [
+      "surface-charts",
+      "surface-tangent-vectors",
+      "surface-area-element",
+      "scalar-surface-integrals",
+      "surface-orientation",
+      "flux-through-surfaces"
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Compared all 40 annotated pages with the lecture. Pages 13–20 work scalar surface integrals and area, and pages 27–40 work normals, orientation and flux using the existing surface methods."
+  },
+  {
     "sourceId": "MH2100_Lecture_11",
     "course": "MH2100",
     "driveFileId": "1UwnNmPDpeJj33xM9JdE9CEtRuX8o8Q5B",
@@ -1193,6 +1253,29 @@
     ]
   },
   {
+    "sourceId": "MH2100_Lecture_11_Annotated_PDF",
+    "course": "MH2100",
+    "driveFileId": "1-1TbwO7OIwQ1Qt3GUIHWqoaDhLnXzoy9",
+    "title": "MH2100_Lecture_11_Annotated",
+    "kind": "annotated_lecture",
+    "status": "annotated_variant",
+    "canonicalParent": "MH2100_Lecture_11",
+    "modifiedAt": "2026-11-13T02:22:04.596Z",
+    "sha256": "e66e35de761ea12b1201e42ae11fb499dfec46aba9000b260e06787691a6e666",
+    "affectedConcepts": [
+      "flux-through-surfaces",
+      "curl-and-local-rotation",
+      "divergence-and-local-flow",
+      "gradient-curl-divergence",
+      "stokes-theorem",
+      "divergence-theorem"
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Compared all 36 annotated pages with the 33-page lecture. The insert on page 22 illustrates div(curl F) = 0. Pages 35–36 apply the existing Stokes boundary and orientation method to a tutorial exercise. The remaining pages add worked steps to lecture examples."
+  },
+  {
     "sourceId": "MH2100_Lecture_12_Final_Exam_Review",
     "course": "MH2100",
     "driveFileId": "10zC5vlK8Muh2OE8LEkAprYheJvQW-efX",
@@ -1208,6 +1291,31 @@
       "review-critical-points",
       "review-total-differentiability"
     ]
+  },
+  {
+    "sourceId": "MH2100_Lecture_12_Final_Exam_Review_Annotated_PDF",
+    "course": "MH2100",
+    "driveFileId": "1-KzgLdEnGmj4b9xIwBlf7zdadtOHaY_v",
+    "title": "MH2100_Lecture_12_Final_Exam_Review_Annotated",
+    "kind": "annotated_lecture",
+    "status": "annotated_variant",
+    "canonicalParent": "MH2100_Lecture_12_Final_Exam_Review",
+    "modifiedAt": "2026-11-16T23:07:47.371Z",
+    "sha256": "7f75104a6f351d38435bded5dc7b40f2a61ce8e64459adb63d047124e32186fb",
+    "affectedConcepts": [
+      "review-integral-methods",
+      "review-change-of-variables",
+      "review-lagrange-box",
+      "review-critical-points",
+      "review-total-differentiability",
+      "lagrange-two-constraints",
+      "divergence-theorem",
+      "spherical-integration"
+    ],
+    "coverageDiff": "already_covered",
+    "reviewedAt": "2026-12-03T17:45:32Z",
+    "reviewer": "Codex",
+    "note": "Compared all 32 annotated pages with the 27-page lecture. Page 16 marks a change to the example presented in this review session. Pages 28–31 work a different example using existing two-constraint Lagrange, compactness and rank checks. Page 32 applies the divergence theorem and spherical integration to a shell. The annotated examples supplement the separately identified canonical review."
   },
   {
     "sourceId": "MH2100_Stewart_Calculus_Chapter_10_Parametric_Equations_And_Polar_Coordinates",
